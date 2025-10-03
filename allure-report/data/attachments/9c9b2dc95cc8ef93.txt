@@ -1,0 +1,79 @@
+[2025-10-03 10:26:32] [INFO]: -------GET Request execution started-------
+[2025-10-03 10:26:32] [INFO]: get USER ID from PUT fixture: ff8081819782e69e0199a86dc94c2856
+[2025-10-03 10:26:32] [INFO]: GET API REQUEST
+[2025-10-03 10:26:32] [INFO]: URL: https://api.restful-api.dev/objects/ff8081819782e69e0199a86dc94c2856
+[2025-10-03 10:26:32] [INFO]: Method: GET
+[2025-10-03 10:26:32] [INFO]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:26:32] [INFO]: Body: undefined
+{
+  id: 'ff8081819782e69e0199a86dc94c2856',
+  name: 'updated pro',
+  data: {
+    year: 2019,
+    price: 2049.99,
+    'CPU model': 'Intel Core i9',
+    'Hard disk size': '1 TB',
+    color: 'silver'
+  }
+}
+[2025-10-03 10:26:32] [INFO]: Status: 200 OK
+[2025-10-03 10:26:32] [INFO]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889da80ff703e28-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:56:32 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=UR3U1x68yYKdbAiNopmKmWQmat8YMvOaH2GCz1DuJnrJAvbMpeIVm1luZlUr6voLE9ewwPsxixkL6H6Vw0bS9pEej3ra3fTJh3oTyJpnNFv%2Fl7o%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:26:32] [INFO]: starting validate id property
+[2025-10-03 10:26:32] [INFO]: ending validate id property
+[2025-10-03 10:26:32] [INFO]: starting validate name property
+[2025-10-03 10:26:32] [INFO]: ending validate name property
+[2025-10-03 10:26:32] [INFO]: starting validate data object
+[2025-10-03 10:26:32] [INFO]: ending validate data object
+[2025-10-03 10:26:32] [INFO]: -------GET Request execution ended-------

@@ -1,0 +1,17 @@
+[2025-09-11 17:46:44] [[32MINFO[39M]: ---Reuse session if storageState.json exists ---
+[2025-09-11 17:46:53] [[32MINFO[39M]: --- using page fixture ---
+[2025-09-11 17:46:53] [[32MINFO[39M]: --- Starting Successful Login Test ---
+[2025-09-11 17:46:53] [[32MINFO[39M]: --- Successful Login Test Completed ---
+[2025-09-11 17:46:53] [[32MINFO[39M]: --- closing context ---
+[2025-09-11 18:21:45] [[32MINFO[39M]: ---Reuse session if storageState.json exists ---
+[2025-09-11 18:21:45] [[32MINFO[39M]: ---First run → login and save session ---
+[2025-09-11 18:21:49] [[32MINFO[39M]: --- navigate to URL ---
+[2025-09-11 18:22:01] [[32MINFO[39M]: ---Enter Username ---
+[2025-09-11 18:22:04] [[32MINFO[39M]: ---Enter password ---
+[2025-09-11 18:22:06] [[32MINFO[39M]: ---click on login button ---
+[2025-09-11 18:22:17] [[32MINFO[39M]: --- using page fixture ---
+[2025-09-11 18:22:17] [[32MINFO[39M]: --- Starting Successful Url Navigate ---
+[2025-09-11 18:22:17] [[32MINFO[39M]: ---  validation started ---
+[2025-09-11 18:22:56] [[32MINFO[39M]: ---  validation ended ---
+[2025-09-11 18:22:56] [[32MINFO[39M]: --- Successful Url Navigate Completed ---
+[2025-09-11 18:23:02] [[32MINFO[39M]: --- closing context ---

@@ -1,0 +1,69 @@
+[2025-10-02 10:57:04] [INFO]: -------DELETE Request execution started-------
+[2025-10-02 10:57:04] [INFO]: USER ID: ff8081819782e69e0199a36361ef1c43
+[2025-10-02 10:57:04] [INFO]: DELETE API REQUEST
+[2025-10-02 10:57:04] [INFO]: URL: https://api.restful-api.dev/objects/ff8081819782e69e0199a36361ef1c43
+[2025-10-02 10:57:04] [INFO]: Method: DELETE
+[2025-10-02 10:57:04] [INFO]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-02 10:57:04] [INFO]: Body: undefined
+{
+  message: 'Object with id = ff8081819782e69e0199a36361ef1c43 has been deleted.'
+}
+[2025-10-02 10:57:04] [INFO]: Status: 200 OK
+[2025-10-02 10:57:04] [INFO]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9881c9deec7bcde1-SIN"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Thu, 02 Oct 2025 05:27:04 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0zWHEEAz8HmqmeNHz2Z2%2BMMcqGdGI5e8JrwX7TrqIfuClm7iLhKnr2CMqu4JIPpAJro8tP8gHyTJqUDJ2eD7iHnKfJADG0LvZ4do8HZm1QVSA9I%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-02 10:57:04] [INFO]: starting validate message property exists
+[2025-10-02 10:57:04] [INFO]: ending validate message property exists
+[2025-10-02 10:57:04] [INFO]: starting validate message property 
+[2025-10-02 10:57:04] [INFO]: ending validate message property
+[2025-10-02 10:57:04] [INFO]: -------DELETE Request execution started-------

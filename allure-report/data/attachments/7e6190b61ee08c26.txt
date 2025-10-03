@@ -1,0 +1,82 @@
+[2025-10-03 10:15:08] [INFO]: -------PUT Request execution started-------
+[2025-10-03 10:15:08] [INFO]: PUT API REQUEST
+[2025-10-03 10:15:08] [INFO]: URL: https://api.restful-api.dev/objects/ff8081819782e69e0199a8635bc32838
+[2025-10-03 10:15:08] [INFO]: Method: PUT
+[2025-10-03 10:15:08] [INFO]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:15:08] [INFO]: Body: {"name":"updated pro","data":{"year":2019,"price":2049.99,"CPU model":"Intel Core i9","Hard disk size":"1 TB","color":"silver"}}
+{
+  id: 'ff8081819782e69e0199a8635bc32838',
+  name: 'updated pro',
+  updatedAt: '2025-10-03T04:45:08.258+00:00',
+  data: {
+    year: 2019,
+    price: 2049.99,
+    'CPU model': 'Intel Core i9',
+    'Hard disk size': '1 TB',
+    color: 'silver'
+  }
+}
+[2025-10-03 10:15:08] [INFO]: Status: 200 OK
+[2025-10-03 10:15:08] [INFO]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889c9ce19184725-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:45:08 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=BirRMMVnu3OafSGXH4wAXX8jM1I%2B6mC7%2FkbhHwPVjgPk%2Bv%2B%2FWY8bN01Q%2FoKIO27mO8QXtojmDI1YiI2B4qklxsTwErie%2FFyE%2BJlDyS896Hc9KeQ%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:15:08] [INFO]: fetch id from PUT response:ff8081819782e69e0199a8635bc32838
+[2025-10-03 10:15:08] [INFO]: starting validate id property
+[2025-10-03 10:15:08] [INFO]: ending validate id property
+[2025-10-03 10:15:08] [INFO]: starting validate name property
+[2025-10-03 10:15:08] [INFO]: ending validate name property
+[2025-10-03 10:15:08] [INFO]: starting validate update property
+[2025-10-03 10:15:08] [INFO]: ending validate update property
+[2025-10-03 10:15:08] [INFO]: starting validate data object
+[2025-10-03 10:15:08] [INFO]: ending validate data object
+[2025-10-03 10:15:08] [INFO]: -------PUT Request execution ended-------

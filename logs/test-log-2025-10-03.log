@@ -1,0 +1,526 @@
+[2025-10-03 10:15:07] [[32MINFO[39M]: POST API REQUEST
+[2025-10-03 10:15:07] [[32MINFO[39M]: URL: https://api.restful-api.dev/objects
+[2025-10-03 10:15:07] [[32MINFO[39M]: Method: POST
+[2025-10-03 10:15:07] [[32MINFO[39M]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:15:07] [[32MINFO[39M]: Body: {"name":"Playwright Laptop","data":{"year":2025,"price":1200}}
+[2025-10-03 10:15:08] [[32MINFO[39M]: Status: 200 OK
+[2025-10-03 10:15:08] [[32MINFO[39M]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889c9cbef794725-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:45:07 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=DXFG%2B0LkcQYy7LZ4cHyERvc7nqYyIv0S0PsFaF%2FejyuPt%2FGfgE7FvqOfKr8n8Csl9hfSfUJ29S9IEAri1g9yiNxeyVNihIPJawfNudjnA1llRpM%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:15:08] [[32MINFO[39M]: -------PUT Request execution started-------
+[2025-10-03 10:15:08] [[32MINFO[39M]: PUT API REQUEST
+[2025-10-03 10:15:08] [[32MINFO[39M]: URL: https://api.restful-api.dev/objects/ff8081819782e69e0199a8635bc32838
+[2025-10-03 10:15:08] [[32MINFO[39M]: Method: PUT
+[2025-10-03 10:15:08] [[32MINFO[39M]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:15:08] [[32MINFO[39M]: Body: {"name":"updated pro","data":{"year":2019,"price":2049.99,"CPU model":"Intel Core i9","Hard disk size":"1 TB","color":"silver"}}
+[2025-10-03 10:15:08] [[32MINFO[39M]: Status: 200 OK
+[2025-10-03 10:15:08] [[32MINFO[39M]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889c9ce19184725-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:45:08 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=BirRMMVnu3OafSGXH4wAXX8jM1I%2B6mC7%2FkbhHwPVjgPk%2Bv%2B%2FWY8bN01Q%2FoKIO27mO8QXtojmDI1YiI2B4qklxsTwErie%2FFyE%2BJlDyS896Hc9KeQ%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:15:08] [[32MINFO[39M]: fetch id from PUT response:ff8081819782e69e0199a8635bc32838
+[2025-10-03 10:15:08] [[32MINFO[39M]: starting validate id property
+[2025-10-03 10:15:08] [[32MINFO[39M]: ending validate id property
+[2025-10-03 10:15:08] [[32MINFO[39M]: starting validate name property
+[2025-10-03 10:15:08] [[32MINFO[39M]: ending validate name property
+[2025-10-03 10:15:08] [[32MINFO[39M]: starting validate update property
+[2025-10-03 10:15:08] [[32MINFO[39M]: ending validate update property
+[2025-10-03 10:15:08] [[32MINFO[39M]: starting validate data object
+[2025-10-03 10:15:08] [[32MINFO[39M]: ending validate data object
+[2025-10-03 10:15:08] [[32MINFO[39M]: -------PUT Request execution ended-------
+[2025-10-03 10:15:08] [[32MINFO[39M]: -------GET Request execution started-------
+[2025-10-03 10:15:08] [[32MINFO[39M]: get USER ID from PUT fixture: ff8081819782e69e0199a8635bc32838
+[2025-10-03 10:15:08] [[32MINFO[39M]: GET API REQUEST
+[2025-10-03 10:15:08] [[32MINFO[39M]: URL: https://api.restful-api.dev/objects/ff8081819782e69e0199a8635bc32838
+[2025-10-03 10:15:08] [[32MINFO[39M]: Method: GET
+[2025-10-03 10:15:08] [[32MINFO[39M]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:15:08] [[32MINFO[39M]: Body: undefined
+[2025-10-03 10:15:08] [[32MINFO[39M]: Status: 200 OK
+[2025-10-03 10:15:08] [[32MINFO[39M]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889c9cfea664725-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:45:08 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6%2Fn%2Bw%2F6b1QY5Zoz%2B0G0e1erH4dxnGLT2Yvl09EpS7roJs3LeEuTPGT9gIS1W9fCdNrxl10Rs0ASq1V2Dh9%2BaWum5wYeUJtkzwBVNfNC3Sm5AXdc%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:15:08] [[32MINFO[39M]: starting validate id property
+[2025-10-03 10:15:08] [[32MINFO[39M]: ending validate id property
+[2025-10-03 10:15:08] [[32MINFO[39M]: starting validate name property
+[2025-10-03 10:15:08] [[32MINFO[39M]: ending validate name property
+[2025-10-03 10:15:08] [[32MINFO[39M]: starting validate data object
+[2025-10-03 10:15:08] [[32MINFO[39M]: ending validate data object
+[2025-10-03 10:15:08] [[32MINFO[39M]: -------GET Request execution ended-------
+[2025-10-03 10:15:08] [[32MINFO[39M]: -------DELETE Request execution started-------
+[2025-10-03 10:15:08] [[32MINFO[39M]: USER ID: ff8081819782e69e0199a8635bc32838
+[2025-10-03 10:15:08] [[32MINFO[39M]: DELETE API REQUEST
+[2025-10-03 10:15:08] [[32MINFO[39M]: URL: https://api.restful-api.dev/objects/ff8081819782e69e0199a8635bc32838
+[2025-10-03 10:15:08] [[32MINFO[39M]: Method: DELETE
+[2025-10-03 10:15:08] [[32MINFO[39M]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:15:08] [[32MINFO[39M]: Body: undefined
+[2025-10-03 10:15:08] [[32MINFO[39M]: Status: 200 OK
+[2025-10-03 10:15:08] [[32MINFO[39M]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889c9d1bbc64725-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:45:08 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Toh%2FJc9d3ZJSTCBoyeYa0679hZbx8Y4FfBksiKb8p3uSpY8v1bM77FBBkwUf4DTzmmym6nWoOdE%2BLJLBPopDkf3TyrnTYwfPdydNEwWDO2zaTms%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:15:08] [[32MINFO[39M]: starting validate message property exists
+[2025-10-03 10:15:08] [[32MINFO[39M]: ending validate message property exists
+[2025-10-03 10:15:08] [[32MINFO[39M]: starting validate message property 
+[2025-10-03 10:15:08] [[32MINFO[39M]: ending validate message property
+[2025-10-03 10:15:08] [[32MINFO[39M]: -------DELETE Request execution started-------
+[2025-10-03 10:26:29] [[32MINFO[39M]: POST API REQUEST
+[2025-10-03 10:26:29] [[32MINFO[39M]: URL: https://api.restful-api.dev/objects
+[2025-10-03 10:26:29] [[32MINFO[39M]: Method: POST
+[2025-10-03 10:26:29] [[32MINFO[39M]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:26:29] [[32MINFO[39M]: Body: {"name":"Playwright Laptop","data":{"year":2025,"price":1200}}
+[2025-10-03 10:26:31] [[32MINFO[39M]: Status: 200 OK
+[2025-10-03 10:26:31] [[32MINFO[39M]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889da7b1ae83e28-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:56:31 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=jkD%2F4bnNFR%2BmxpoBh%2BjK30y%2FEhdutr7Rl2durAT1iaG4aZ1qDEG44f2uVS%2F4LPFWUMllgkTYZ7hL5dgMWDviIQ4hhTnZQhpW3XrCoRgtY5Hhsf4%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:26:31] [[32MINFO[39M]: -------PUT Request execution started-------
+[2025-10-03 10:26:31] [[32MINFO[39M]: PUT API REQUEST
+[2025-10-03 10:26:31] [[32MINFO[39M]: URL: https://api.restful-api.dev/objects/ff8081819782e69e0199a86dc94c2856
+[2025-10-03 10:26:31] [[32MINFO[39M]: Method: PUT
+[2025-10-03 10:26:31] [[32MINFO[39M]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:26:31] [[32MINFO[39M]: Body: {"name":"updated pro","data":{"year":2019,"price":2049.99,"CPU model":"Intel Core i9","Hard disk size":"1 TB","color":"silver"}}
+[2025-10-03 10:26:31] [[32MINFO[39M]: Status: 200 OK
+[2025-10-03 10:26:31] [[32MINFO[39M]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889da7e9d683e28-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:56:31 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=b0%2BQuRwi1ADMYlntnLPK9BFM755sk6Ws3sf4i9vPhsozk%2F4ZZY3%2BEW9S8v4k2zGW4yL4hRdYqWuR8RF9zIBePKxdvvUXBBY%2F6vLir04Ml9G%2BJm8%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:26:31] [[32MINFO[39M]: fetch id from PUT response:ff8081819782e69e0199a86dc94c2856
+[2025-10-03 10:26:31] [[32MINFO[39M]: starting validate id property
+[2025-10-03 10:26:31] [[32MINFO[39M]: ending validate id property
+[2025-10-03 10:26:31] [[32MINFO[39M]: starting validate name property
+[2025-10-03 10:26:31] [[32MINFO[39M]: ending validate name property
+[2025-10-03 10:26:31] [[32MINFO[39M]: starting validate update property
+[2025-10-03 10:26:31] [[32MINFO[39M]: ending validate update property
+[2025-10-03 10:26:31] [[32MINFO[39M]: starting validate data object
+[2025-10-03 10:26:32] [[32MINFO[39M]: ending validate data object
+[2025-10-03 10:26:32] [[32MINFO[39M]: -------PUT Request execution ended-------
+[2025-10-03 10:26:32] [[32MINFO[39M]: -------GET Request execution started-------
+[2025-10-03 10:26:32] [[32MINFO[39M]: get USER ID from PUT fixture: ff8081819782e69e0199a86dc94c2856
+[2025-10-03 10:26:32] [[32MINFO[39M]: GET API REQUEST
+[2025-10-03 10:26:32] [[32MINFO[39M]: URL: https://api.restful-api.dev/objects/ff8081819782e69e0199a86dc94c2856
+[2025-10-03 10:26:32] [[32MINFO[39M]: Method: GET
+[2025-10-03 10:26:32] [[32MINFO[39M]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:26:32] [[32MINFO[39M]: Body: undefined
+[2025-10-03 10:26:32] [[32MINFO[39M]: Status: 200 OK
+[2025-10-03 10:26:32] [[32MINFO[39M]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889da80ff703e28-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:56:32 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=UR3U1x68yYKdbAiNopmKmWQmat8YMvOaH2GCz1DuJnrJAvbMpeIVm1luZlUr6voLE9ewwPsxixkL6H6Vw0bS9pEej3ra3fTJh3oTyJpnNFv%2Fl7o%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:26:32] [[32MINFO[39M]: starting validate id property
+[2025-10-03 10:26:32] [[32MINFO[39M]: ending validate id property
+[2025-10-03 10:26:32] [[32MINFO[39M]: starting validate name property
+[2025-10-03 10:26:32] [[32MINFO[39M]: ending validate name property
+[2025-10-03 10:26:32] [[32MINFO[39M]: starting validate data object
+[2025-10-03 10:26:32] [[32MINFO[39M]: ending validate data object
+[2025-10-03 10:26:32] [[32MINFO[39M]: -------GET Request execution ended-------
+[2025-10-03 10:26:32] [[32MINFO[39M]: -------DELETE Request execution started-------
+[2025-10-03 10:26:32] [[32MINFO[39M]: USER ID: ff8081819782e69e0199a86dc94c2856
+[2025-10-03 10:26:32] [[32MINFO[39M]: DELETE API REQUEST
+[2025-10-03 10:26:32] [[32MINFO[39M]: URL: https://api.restful-api.dev/objects/ff8081819782e69e0199a86dc94c2856
+[2025-10-03 10:26:32] [[32MINFO[39M]: Method: DELETE
+[2025-10-03 10:26:32] [[32MINFO[39M]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-03 10:26:32] [[32MINFO[39M]: Body: undefined
+[2025-10-03 10:26:32] [[32MINFO[39M]: Status: 200 OK
+[2025-10-03 10:26:32] [[32MINFO[39M]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9889da8359403e28-BOM"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Fri, 03 Oct 2025 04:56:32 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=SUoKLg0KTW7XYiOm8DCUzKxiJ9s9GGgj4lDW6LWvRKUJdopxqhE6Drcez21d77ovV%2FEsGXhxa01J6LdSVsGnuY82PsQ5gFmHjXM8evt%2FvalW5a4%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+[2025-10-03 10:26:32] [[32MINFO[39M]: starting validate message property exists
+[2025-10-03 10:26:32] [[32MINFO[39M]: ending validate message property exists
+[2025-10-03 10:26:32] [[32MINFO[39M]: starting validate message property 
+[2025-10-03 10:26:32] [[32MINFO[39M]: ending validate message property
+[2025-10-03 10:26:32] [[32MINFO[39M]: -------DELETE Request execution started-------

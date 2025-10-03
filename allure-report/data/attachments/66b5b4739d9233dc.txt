@@ -1,0 +1,4 @@
+Environment=staging
+Base URL=https://api.example.com
+API Version=v1
+Executed By=Automated Runner

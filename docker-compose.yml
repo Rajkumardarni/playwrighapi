@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  playwright-tests:
+    build: .
+    container_name: playwright-tests
+    working_dir: /app
+    tty: true
+    volumes:
+      - .:/app # mount project code
+      - ./reports:/app/playwright-report # mount HTML report to host
+      - /app/node_modules # keep node_modules inside container

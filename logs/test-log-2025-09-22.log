@@ -1,0 +1,48 @@
+[2025-09-22 16:18:55] [[32MINFO[39M]: POST API REQUEST
+[2025-09-22 16:18:55] [[32MINFO[39M]: URL: 
+[2025-09-22 16:18:55] [[32MINFO[39M]: Method: 
+[2025-09-22 16:18:55] [[32MINFO[39M]: Headers: 
+[2025-09-22 16:18:55] [[32MINFO[39M]: Body: 
+[2025-09-22 16:18:56] [[32MINFO[39M]: -------PUT Request execution started-------
+[2025-09-22 16:18:56] [[32MINFO[39M]: PUT API REQUEST
+[2025-09-22 16:18:56] [[32MINFO[39M]: URL: 
+[2025-09-22 16:18:56] [[32MINFO[39M]: Method: 
+[2025-09-22 16:18:56] [[32MINFO[39M]: Headers: 
+[2025-09-22 16:18:56] [[32MINFO[39M]: Body: 
+[2025-09-22 16:18:56] [[32MINFO[39M]: --- PUT API Response ---
+[2025-09-22 16:18:56] [[32MINFO[39M]: fetch id from PUT response
+[2025-09-22 16:18:56] [[32MINFO[39M]: starting validate id property
+[2025-09-22 16:18:56] [[32MINFO[39M]: ending validate id property
+[2025-09-22 16:18:56] [[32MINFO[39M]: starting validate name property
+[2025-09-22 16:18:56] [[32MINFO[39M]: ending validate name property
+[2025-09-22 16:18:56] [[32MINFO[39M]: starting validate update property
+[2025-09-22 16:18:56] [[32MINFO[39M]: ending validate update property
+[2025-09-22 16:18:56] [[32MINFO[39M]: starting validate data object
+[2025-09-22 16:18:56] [[32MINFO[39M]: ending validate data object
+[2025-09-22 16:18:56] [[32MINFO[39M]: -------PUT Request execution ended-------
+[2025-09-22 16:18:57] [[32MINFO[39M]: -------GET Request execution started-------
+[2025-09-22 16:18:57] [[32MINFO[39M]: GET API REQUEST
+[2025-09-22 16:18:57] [[32MINFO[39M]: URL: 
+[2025-09-22 16:18:57] [[32MINFO[39M]: Method: 
+[2025-09-22 16:18:57] [[32MINFO[39M]: Headers: 
+[2025-09-22 16:18:57] [[32MINFO[39M]: Body: 
+[2025-09-22 16:18:57] [[32MINFO[39M]: --- GET API Response ---
+[2025-09-22 16:18:57] [[32MINFO[39M]: starting validate id property
+[2025-09-22 16:18:57] [[32MINFO[39M]: ending validate id property
+[2025-09-22 16:18:57] [[32MINFO[39M]: starting validate name property
+[2025-09-22 16:18:57] [[32MINFO[39M]: ending validate name property
+[2025-09-22 16:18:57] [[32MINFO[39M]: starting validate data object
+[2025-09-22 16:18:57] [[32MINFO[39M]: ending validate data object
+[2025-09-22 16:18:57] [[32MINFO[39M]: -------GET Request execution ended-------
+[2025-09-22 16:18:57] [[32MINFO[39M]: -------DELETE Request execution started-------
+[2025-09-22 16:18:57] [[32MINFO[39M]: DELETE API REQUEST
+[2025-09-22 16:18:57] [[32MINFO[39M]: URL: 
+[2025-09-22 16:18:57] [[32MINFO[39M]: Method: 
+[2025-09-22 16:18:57] [[32MINFO[39M]: Headers: 
+[2025-09-22 16:18:57] [[32MINFO[39M]: Body: 
+[2025-09-22 16:18:57] [[32MINFO[39M]: --- DELETE API Response ---
+[2025-09-22 16:18:57] [[32MINFO[39M]: starting validate message property exists
+[2025-09-22 16:18:57] [[32MINFO[39M]: ending validate message property exists
+[2025-09-22 16:18:57] [[32MINFO[39M]: starting validate message property 
+[2025-09-22 16:18:57] [[32MINFO[39M]: ending validate message property
+[2025-09-22 16:18:57] [[32MINFO[39M]: -------DELETE Request execution started-------

@@ -1,0 +1,71 @@
+[2025-10-02 10:57:01] [INFO]: POST API REQUEST
+[2025-10-02 10:57:01] [INFO]: URL: https://api.restful-api.dev/objects
+[2025-10-02 10:57:01] [INFO]: Method: POST
+[2025-10-02 10:57:01] [INFO]: Headers: {
+  "Content-Type": "application/json",
+  "Accept": "application/json"
+}
+[2025-10-02 10:57:01] [INFO]: Body: {"name":"Playwright Laptop","data":{"year":2025,"price":1200}}
+{
+  id: 'ff8081819782e69e0199a36361ef1c43',
+  name: 'Playwright Laptop',
+  createdAt: '2025-10-02T05:27:03.407+00:00',
+  data: { year: 2025, price: 1200 }
+}
+[2025-10-02 10:57:03] [INFO]: Status: 200 OK
+[2025-10-02 10:57:03] [INFO]: Response Headers: [
+  [
+    "alt-svc",
+    "h3=\":443\"; ma=86400"
+  ],
+  [
+    "cf-cache-status",
+    "DYNAMIC"
+  ],
+  [
+    "cf-ray",
+    "9881c9d6298dcde1-SIN"
+  ],
+  [
+    "connection",
+    "keep-alive"
+  ],
+  [
+    "content-encoding",
+    "br"
+  ],
+  [
+    "content-type",
+    "application/json"
+  ],
+  [
+    "date",
+    "Thu, 02 Oct 2025 05:27:03 GMT"
+  ],
+  [
+    "nel",
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  [
+    "report-to",
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=AcKLWxXp1lMIaMf0BoAPs3WYCvdr6RsXYkS4OD3AD5C%2B34%2BIAEZ91KxMQYCfd5CqG8CvB1Aeu3WdG%2ByyXxfPh7AHK3wfzPS%2FKXjnI3z8wdv1TQk%3D\"}]}"
+  ],
+  [
+    "server",
+    "cloudflare"
+  ],
+  [
+    "transfer-encoding",
+    "chunked"
+  ],
+  [
+    "vary",
+    "Origin, Access-Control-Request-Method, Access-Control-Request-Headers"
+  ]
+]
+POST Response: {
+  id: 'ff8081819782e69e0199a36361ef1c43',
+  name: 'Playwright Laptop',
+  createdAt: '2025-10-02T05:27:03.407+00:00',
+  data: { year: 2025, price: 1200 }
+}
